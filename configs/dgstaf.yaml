@@ -65,7 +65,7 @@ model:
   ot_iters: 100                  # [choice] Sinkhorn iterations
 
 train:
-  epochs: 200                    # [paper] maximum, with early stopping
+  epochs: 150                   # [paper] maximum, with early stopping
   batch_size: 64                 # [paper]
   lr_max: 5.0e-4                 # [paper] initial learning rate (peak of the cyclic schedule)
   lr_base: 5.0e-5                # [choice] lower bound of the cyclic schedule
