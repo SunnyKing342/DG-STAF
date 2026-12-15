@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚦 DG-STAF
+# 🔀 DG-STAF
 
 ### Dynamic Gated Spatio-Temporal Adaptive Fusion for Cross-Source Multimodal Entity Alignment in Roadside Edge Systems
 
