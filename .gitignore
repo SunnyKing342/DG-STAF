@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pt
+*.ckpt
+data/toy/
+data/bench*/
+*token*
+.env
+results/
